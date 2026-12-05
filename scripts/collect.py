@@ -11,6 +11,7 @@ import io
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -75,10 +76,11 @@ def fetch_quotes(symbols: list[str], period: str = "6mo") -> dict[str, dict]:
         return out
     try:
         df = yf.download(symbols, period=period, interval="1d", auto_adjust=False,
-                         progress=False, group_by="ticker", threads=True)
+                         progress=False, group_by="ticker", threads=False)
     except Exception as e:  # noqa: BLE001
         log_err(f"yfinance 다운로드 실패: {e}")
         return out
+    missing = []
     for s in symbols:
         try:
             close = df[s]["Close"] if len(symbols) > 1 else df["Close"]
@@ -88,9 +90,22 @@ def fetch_quotes(symbols: list[str], period: str = "6mo") -> dict[str, dict]:
             if st:
                 out[s] = st
             else:
-                log_err(f"{s}: 데이터 부족")
+                missing.append(s)
+        except Exception:  # noqa: BLE001
+            missing.append(s)
+    # 빠진 종목은 하나씩 다시 시도
+    for s in missing:
+        time.sleep(1)
+        try:
+            h = yf.Ticker(s).history(period=period, interval="1d", auto_adjust=False)
+            st = series_stats(h["Close"]) if len(h) else None
+            if st:
+                out[s] = st
+                continue
         except Exception as e:  # noqa: BLE001
             log_err(f"{s}: {e}")
+            continue
+        log_err(f"{s}: 데이터 부족")
     return out
 
 
@@ -253,6 +268,7 @@ def main() -> None:
         news += parse_feed(f["url"], f["name"], cfg.get("news_per_feed", 8), since)
     ticker_news = {}
     for t in tickers:
+        time.sleep(2)  # 요청 간격 (429 방지)
         q = f"https://news.google.com/rss/search?q={t}+stock+when:{'3d' if brief_type == 'weekly' else '1d'}&hl=en-US&gl=US&ceid=US:en"
         ticker_news[t] = parse_feed(q, f"Google News ({t})", cfg.get("news_per_ticker", 3), since)
 
@@ -272,6 +288,7 @@ def main() -> None:
         "earnings": fetch_earnings(tickers),
         "errors": errors,
     }
+    (ROOT / "data").mkdir(exist_ok=True)
     out = ROOT / "data" / f"{date}.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"saved {out} (errors: {len(errors)})")
