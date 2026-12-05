@@ -62,6 +62,17 @@ def arrow(v) -> str:
     return "▲" if v > 0 else "▼"
 
 
+def fpct_short(v) -> str:
+    """좁은 칸용: 1,000% 이상은 '배'로 표시."""
+    if v is None:
+        return "-"
+    if v >= 1000:
+        return f"{v / 100 + 1:,.0f}배"
+    if abs(v) >= 100:
+        return f"{v:+.0f}%"
+    return fpct(v)
+
+
 def fnum(v, nd=2) -> str:
     return "-" if v is None else f"{v:,.{nd}f}"
 
@@ -342,7 +353,8 @@ def ma_trend(s: dict) -> tuple[str, HexColor] | None:
 def page_stocks(d: Doc, data: dict, ct: dict) -> None:
     d.new_page("관심 · 보유 종목", "전일 종가 기준")
     d.para("이동평균선 = 최근 N거래일 종가의 평균. 주가가 선보다 <font color='#D93B3B'>위</font>면 그 기간 흐름이 강하고, "
-           "<font color='#2F6FEB'>아래</font>면 약하다는 뜻. %는 주가와 선의 거리.", style(9.5, color=SUB, leading=14), gap=10)
+           "<font color='#2F6FEB'>아래</font>면 약하다는 뜻. %는 주가와 선의 거리. "
+           "기간별 등락은 주가 기준(배당 제외), '전체'는 상장(데이터 시작) 이후.", style(9.5, color=SUB, leading=14), gap=10)
     notes = ct.get("stock_notes", {})
     holdings = set(data.get("holdings", []))
     inner = W - 2 * M - 24
@@ -369,17 +381,19 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
         c.drawString(M + 200, top - 26, f"{arrow(s.get('change_pct'))} {fpct(s.get('change_pct'))}")
         # 기간별 등락 5칸
         periods = (("1주", "week_change_pct"), ("1개월", "month_change_pct"), ("3개월", "m3_change_pct"),
-                   ("1년", "y1_change_pct"), ("3년", "y3_change_pct"))
-        pw = inner / 5
+                   ("1년", "y1_change_pct"), ("3년", "y3_change_pct"), ("전체", "all_change_pct"))
+        pw = inner / 6
         for i, (lab, k) in enumerate(periods):
             x = M + 12 + i * pw
             v = s.get(k)
             c.setFillColor(SUB)
             c.setFont("KR", 8.5)
+            if k == "all_change_pct" and s.get("all_since"):
+                lab = f"전체({s['all_since'][:4]}~)"
             c.drawCentredString(x + pw / 2, top - 64, lab)
             c.setFillColor(color_for(v))
             c.setFont("KRB", 10.5)
-            c.drawCentredString(x + pw / 2, top - 79, fpct(v) if v is not None else "-")
+            c.drawCentredString(x + pw / 2, top - 79, fpct_short(v))
         c.setStrokeColor(LINE)
         c.line(M + 12, top - 88, W - M - 12, top - 88)
         d.spark(W - M - 80, top - 46, 66, 24, s.get("spark"), color_for(s.get("change_pct")))

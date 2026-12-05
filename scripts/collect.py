@@ -66,6 +66,11 @@ def period_returns(close) -> dict:
         base = close[close.index <= target]
         if len(base):  # 상장 기간이 짧으면 생략
             out[key] = round((last / float(base.iloc[-1]) - 1) * 100, 2)
+    # 전체 기간 (데이터 시작일 = 대부분 상장일 기준)
+    first = float(close.iloc[0])
+    if first > 0 and (last_dt - close.index[0]).days > 365 * 3:
+        out["all_change_pct"] = round((last / first - 1) * 100, 2)
+        out["all_since"] = str(close.index[0].date())
     return out
 
 
@@ -224,7 +229,7 @@ def main() -> None:
     fx_syms = {k: v["symbol"] for k, v in cfg["fx"].items()}
     all_syms = list(cfg["indices"]) + list(ind_syms.values()) + list(fx_syms.values())
     quotes = fetch_quotes(all_syms)
-    quotes.update(fetch_quotes(tickers, period="3y"))  # 종목은 3년치 (3개월·1년·3년 등락용)
+    quotes.update(fetch_quotes(tickers, period="max"))  # 종목은 전체 기간 (3개월·1년·3년·전체 등락용)
 
     indicators = {}
     treasury = fetch_treasury()
