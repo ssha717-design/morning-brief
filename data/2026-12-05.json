@@ -1,7 +1,7 @@
 {
  "kst_date": "2026-12-05",
  "brief_type": "daily",
- "generated_at_kst": "2026-12-05 15:34",
+ "generated_at_kst": "2026-12-05 15:52",
  "indices": {
   "^GSPC": {
    "last": 7297.0698,
@@ -476,6 +476,106 @@
    "y3_change_pct": 205.01,
    "y5_change_pct": 352.25
   },
+  "QLD": {
+   "last": 72.42,
+   "prev": 76.45,
+   "change": -4.03,
+   "change_pct": -5.27,
+   "week_change_pct": 0.93,
+   "month_change_pct": -12.55,
+   "as_of": "2026-12-04",
+   "spark": [
+    82.81,
+    72.27,
+    74.11,
+    79.15,
+    78.2,
+    81.83,
+    81.3,
+    79.3,
+    75.08,
+    73.98,
+    74.51,
+    71.26,
+    63.52,
+    71.91,
+    69.07,
+    68.15,
+    71.75,
+    73.35,
+    75.98,
+    75.11,
+    76.45,
+    72.42
+   ],
+   "ma5": 74.662,
+   "ma20": 74.3215,
+   "ma60": 85.77,
+   "m3_change_pct": -20.14,
+   "y1_change_pct": -0.28,
+   "y3_change_pct": 113.69,
+   "y5_change_pct": 74.72
+  },
+  "ANT": {
+   "last": 126.0,
+   "prev": 121.04,
+   "change": 4.96,
+   "change_pct": 4.1,
+   "week_change_pct": 37.14,
+   "month_change_pct": 29.67,
+   "as_of": "2026-12-04",
+   "spark": [
+    97.17,
+    88.91,
+    87.64,
+    81.91,
+    82.79,
+    91.88,
+    106.45,
+    110.76,
+    111.78,
+    121.04,
+    126.0
+   ],
+   "ma5": 115.206
+  },
+  "SPCX": {
+   "last": 132.01,
+   "prev": 138.74,
+   "change": -6.73,
+   "change_pct": -4.85,
+   "week_change_pct": -1.18,
+   "month_change_pct": -2.88,
+   "as_of": "2026-12-04",
+   "spark": [
+    135.92,
+    123.62,
+    134.27,
+    142.07,
+    143.09,
+    139.75,
+    139.94,
+    139.11,
+    137.36,
+    141.7,
+    143.5,
+    138.43,
+    127.79,
+    133.35,
+    125.81,
+    127.44,
+    133.59,
+    137.92,
+    137.5,
+    139.87,
+    138.74,
+    132.01
+   ],
+   "ma5": 137.208,
+   "ma20": 136.662,
+   "ma60": 145.7182,
+   "m3_change_pct": -10.77
+  },
   "AAPL": {
    "last": 345.87,
    "prev": 346.85,
@@ -516,92 +616,136 @@
    "y3_change_pct": 82.58,
    "y5_change_pct": 113.71
   },
-  "MSFT": {
-   "last": 450.0,
-   "prev": 467.11,
-   "change": -17.11,
-   "change_pct": -3.66,
-   "week_change_pct": -8.69,
-   "month_change_pct": -19.04,
+  "PLTR": {
+   "last": 177.92,
+   "prev": 181.77,
+   "change": -3.85,
+   "change_pct": -2.12,
+   "week_change_pct": 3.34,
+   "month_change_pct": 3.62,
    "as_of": "2026-12-04",
    "spark": [
-    555.8,
-    535.93,
-    530.61,
-    545.18,
-    533.16,
-    521.13,
-    523.0,
-    523.88,
-    517.99,
-    506.24,
-    508.29,
-    498.3,
-    484.52,
-    492.5,
-    496.13,
-    489.93,
-    492.85,
-    487.2,
-    475.46,
-    476.54,
-    467.11,
-    450.0
+    171.7,
+    154.99,
+    160.38,
+    169.2,
+    168.82,
+    172.4,
+    171.58,
+    167.99,
+    160.39,
+    156.56,
+    156.67,
+    153.68,
+    143.49,
+    159.36,
+    161.18,
+    163.59,
+    172.17,
+    168.39,
+    180.55,
+    183.84,
+    181.77,
+    177.92
    ],
-   "ma5": 471.262,
-   "ma20": 501.001,
-   "ma60": 513.5863,
-   "m3_change_pct": -9.95,
-   "y1_change_pct": -6.41,
-   "y3_change_pct": 21.9,
-   "y5_change_pct": 39.31
+   "ma5": 178.494,
+   "ma20": 166.4965,
+   "ma60": 181.3168,
+   "m3_change_pct": 2.06,
+   "y1_change_pct": 0.0,
+   "y3_change_pct": 866.96,
+   "y5_change_pct": 837.41
   },
-  "TSLA": {
-   "last": 410.65,
-   "prev": 424.76,
-   "change": -14.11,
-   "change_pct": -3.32,
-   "week_change_pct": 2.66,
-   "month_change_pct": 6.61,
+  "MU": {
+   "last": 727.08,
+   "prev": 761.1,
+   "change": -34.02,
+   "change_pct": -4.47,
+   "week_change_pct": 12.39,
+   "month_change_pct": -8.57,
    "as_of": "2026-12-04",
    "spark": [
-    385.19,
-    343.69,
-    358.22,
-    378.05,
-    379.78,
-    390.84,
-    397.45,
-    390.22,
-    379.74,
-    380.11,
-    383.72,
-    374.41,
-    345.82,
-    385.46,
-    384.68,
-    380.14,
-    400.0,
-    413.73,
-    424.46,
-    424.59,
-    424.76,
-    410.65
+    795.23,
+    656.39,
+    690.0,
+    733.15,
+    725.11,
+    811.3,
+    798.44,
+    778.31,
+    719.02,
+    712.42,
+    705.27,
+    690.44,
+    594.51,
+    707.7,
+    629.79,
+    601.25,
+    646.95,
+    690.46,
+    731.58,
+    719.51,
+    761.1,
+    727.08
    ],
-   "ma5": 419.638,
-   "ma20": 390.3415,
-   "ma60": 379.9282,
-   "m3_change_pct": 15.98,
-   "y1_change_pct": -9.65,
-   "y3_change_pct": 74.31,
-   "y5_change_pct": 21.38
+   "ma5": 725.946,
+   "ma20": 708.6695,
+   "ma60": 880.0647,
+   "m3_change_pct": -28.48,
+   "y1_change_pct": 220.79,
+   "y3_change_pct": 878.71,
+   "y5_change_pct": 790.81
+  },
+  "TSM": {
+   "last": 358.41,
+   "prev": 376.05,
+   "change": -17.64,
+   "change_pct": -4.69,
+   "week_change_pct": 1.43,
+   "month_change_pct": -9.44,
+   "as_of": "2026-12-04",
+   "spark": [
+    395.75,
+    353.1,
+    375.44,
+    388.62,
+    396.48,
+    413.35,
+    405.49,
+    398.73,
+    373.45,
+    359.69,
+    362.62,
+    352.09,
+    318.71,
+    363.6,
+    349.2,
+    342.34,
+    353.34,
+    365.37,
+    378.32,
+    370.61,
+    376.05,
+    358.41
+   ],
+   "ma5": 369.752,
+   "ma20": 370.0955,
+   "ma60": 413.2995,
+   "m3_change_pct": -16.44,
+   "y1_change_pct": 22.35,
+   "y3_change_pct": 269.46,
+   "y5_change_pct": 200.35
   }
  },
  "watchlist": [
   "NVDA",
+  "QLD",
+  "ANT",
+  "SPCX",
   "AAPL",
-  "MSFT",
-  "TSLA"
+  "PLTR",
+  "MU",
+  "TSM"
  ],
  "holdings": [],
  "news": [
@@ -662,6 +806,13 @@
    "published_kst": "12/05 05:51"
   },
   {
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "source": "CNBC Top News",
+   "published_kst": "12/05 15:00"
+  },
+  {
    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
@@ -676,18 +827,11 @@
    "published_kst": "12/05 05:44"
   },
   {
-   "title": "How cryptography guards what matters most: Visualization",
-   "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-   "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+   "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+   "summary": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
+   "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
    "source": "CNBC Top News",
-   "published_kst": "12/05 02:38"
-  },
-  {
-   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "source": "CNBC Top News",
-   "published_kst": "12/05 05:52"
+   "published_kst": "12/05 15:00"
   },
   {
    "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
@@ -777,6 +921,53 @@
     "published_kst": "12/05 07:23"
    }
   ],
+  "QLD": [],
+  "ANT": [
+   {
+    "title": "Hugging Face CEO: AI's power concentration is 'quite scary'",
+    "summary": "Clément Delangue, Hugging Face Founder and CEO, joins Yahoo Finance's Deirdre Bosa to discuss how concentrated talent and compute are giving a handful of labs, Anthropic (ANT) in particular, unprecedented power, and that open source is the best way to counterbalance it.",
+    "url": "https://finance.yahoo.com/video/hugging-face-ceo-ais-power-concentration-is-quite-scary-215718594.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 06:57"
+   },
+   {
+    "title": "OpenAI reignites AI fears as natural gas fuels the boom",
+    "summary": "Kevin Kelly and his panel of experts weigh in on new reports that OpenAI (OPAI.PVT) is seeding the ground to rival Anthropic (ANT) as encryption concerns continue to mount. The panel also explores the growing connection between the AI infrastructure boom and natural gas, highlighting the critical ro",
+    "url": "https://finance.yahoo.com/video/openai-reignites-ai-fears-as-natural-gas-fuels-the-boom-185734240.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 03:57"
+   },
+   {
+    "title": "Balancing AI job market fears and Bill Gates' warning of existential threats",
+    "summary": "Host Kevin Kelly, Kelly Intelligence founder, CEO, and CCO, and his panel of experts weigh in on whether early AI-and-jobs doomsday predictions from Bill Gates and Anthropic (ANT) CEO Dario Amodei have panned out and if more jobs will be found outside Big Tech. Today's panel includes Peter Lazaroff,",
+    "url": "https://finance.yahoo.com/video/balancing-ai-job-market-fears-and-bill-gates-warning-of-existential-threats-182813905.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 03:28"
+   }
+  ],
+  "SPCX": [
+   {
+    "title": "What a combined Tesla and SpaceX would look like in one chart",
+    "summary": "Tesla and SpaceX, together worth about $3.6 trillion, are still in talks to merge. Their latest results show what Tesla shareholders would be buying into.",
+    "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 01:21"
+   },
+   {
+    "title": "What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?",
+    "summary": "Starmind is SpaceX's planned constellation of satellites that would run AI workloads in orbit — essentially data centers in space.",
+    "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 00:23"
+   },
+   {
+    "title": "Elon Musk agrees Bitcoin can recover from crash",
+    "summary": "The Tesla CEO signaled he thinks the cryptocurrency can bounce back, and told holders there is no immediate risk from the AI security scare.",
+    "url": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash",
+    "source": "TheStreet",
+    "published_kst": "12/05 15:28"
+   }
+  ],
   "AAPL": [
    {
     "title": "Three money managers who won't touch crypto, and one who will",
@@ -800,50 +991,73 @@
     "published_kst": "12/05 09:06"
    }
   ],
-  "MSFT": [
+  "PLTR": [
    {
-    "title": "OpenAI's miss exposes the AI trade's concentration problem",
-    "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions",
-    "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
-    "source": "Yahoo Finance Video",
-    "published_kst": "12/05 07:11"
+    "title": "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
+    "summary": "Palantir Technologies (NasdaqGS:PLTR) has been targeted by foreign espionage activity linked to its AI and defense work. The New York Times reported that Palantir staff have experienced harassment believed to be organized by foreign governments over the firm’s support for Ukraine. The incident raise",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-targeted-foreign-051220640.html",
+    "source": "Simply Wall St.",
+    "published_kst": "12/05 14:12"
    },
    {
-    "title": "Three money managers who won't touch crypto, and one who will",
-    "summary": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takea",
-    "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
-    "source": "Yahoo Finance Video",
-    "published_kst": "12/05 03:52"
+    "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+    "summary": "The latest trading activity involved some familiar names across ARK's portfolios, with the investment manager making changes to its holdings across established and emerging companies.",
+    "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY",
+    "source": "Stocktwits",
+    "published_kst": "12/05 12:59"
    },
    {
-    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't st",
-    "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-    "source": "Yahoo Finance Video",
-    "published_kst": "12/05 00:17"
+    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+    "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+    "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+    "source": "decrypt",
+    "published_kst": "12/05 05:06"
    }
   ],
-  "TSLA": [
+  "MU": [
    {
-    "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
-    "summary": "One of Tesla's (TSLA) biggest upcoming products still doesn't have a reveal date.",
-    "url": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html",
+    "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+    "summary": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade.",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
     "source": "Yahoo Finance",
-    "published_kst": "12/05 02:09"
+    "published_kst": "12/05 02:28"
    },
    {
-    "title": "What a combined Tesla and SpaceX would look like in one chart",
-    "summary": "Tesla and SpaceX, together worth about $3.6 trillion, are still in talks to merge. Their latest results show what Tesla shareholders would be buying into.",
-    "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
-    "source": "Yahoo Finance",
-    "published_kst": "12/05 01:21"
+    "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+    "summary": "Micron and Taiwan Semiconductor are both cashing in on the AI-building boom, but only one gets paid the same way, no matter where memory prices go.",
+    "url": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/",
+    "source": "Motley Fool",
+    "published_kst": "12/05 10:20"
    },
+   {
+    "title": "A NAND Warning Hit Micron. Its President Said He Doesn’t “See a Time” Memory Comes Into Balance",
+    "summary": "Key TakeawaysMicron fell 14% and Sandisk 16% on Nov. 20 after TrendForce said Chinese cloud providers sharply cut their 2027 enterprise SSD orders.",
+    "url": "https://www.tikr.com/blog/a-nand-warning-hit-micron-its-president-said-he-doesnt-see-a-time-memory-comes-into-balance?ref=yahoofinance&tlnk=yf-261204-mvhvq59g",
+    "source": "TIKR",
+    "published_kst": "12/05 09:50"
+   }
+  ],
+  "TSM": [
    {
     "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
     "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't st",
     "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
     "source": "Yahoo Finance Video",
     "published_kst": "12/05 00:17"
+   },
+   {
+    "title": "TSMC says it has not increased investment in Arizona factory",
+    "summary": "SAN FRANCISCO, Dec 4 (Reuters) - Taiwan's TSMC said it had not increased an investment in a chip production campus in Arizona, clarifying that the $100 billion figure announced by its chairman, CC Wei",
+    "url": "https://finance.yahoo.com/technology/articles/tsmc-says-not-increased-investment-014625801.html",
+    "source": "Reuters",
+    "published_kst": "12/05 10:55"
+   },
+   {
+    "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+    "summary": "Micron and Taiwan Semiconductor are both cashing in on the AI-building boom, but only one gets paid the same way, no matter where memory prices go.",
+    "url": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/",
+    "source": "Motley Fool",
+    "published_kst": "12/05 10:20"
    }
   ]
  },
@@ -918,16 +1132,24 @@
  },
  "earnings": [
   {
-   "ticker": "MSFT",
-   "date": "2027-01-27"
+   "ticker": "MU",
+   "date": "2026-12-17"
   },
   {
-   "ticker": "TSLA",
-   "date": "2027-01-27"
+   "ticker": "TSM",
+   "date": "2027-01-14"
   },
   {
    "ticker": "AAPL",
    "date": "2027-01-28"
+  },
+  {
+   "ticker": "PLTR",
+   "date": "2027-02-01"
+  },
+  {
+   "ticker": "SPCX",
+   "date": "2027-02-09"
   },
   {
    "ticker": "NVDA",
