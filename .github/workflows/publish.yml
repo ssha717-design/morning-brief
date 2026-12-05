@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.pages.outputs.base_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +28,8 @@ jobs:
         id: d
         run: |
           D="${{ github.event.inputs.date }}"
-          [ -z "$D" ] && D=$(ls content/*.json | sort | tail -1 | xargs basename | sed 's/.json//')
+          [ -z "$D" ] && D=$(ls content/*.json 2>/dev/null | sort | tail -1 | xargs -r basename | sed 's/.json//')
+          [ -n "$D" ] || { echo "content 파일 없음 — 건너뜀"; exit 1; }
           echo "date=$D" >> "$GITHUB_OUTPUT"
       - run: python scripts/validate_content.py content/${{ steps.d.outputs.date }}.json
       - run: python scripts/render.py ${{ steps.d.outputs.date }}
@@ -40,10 +41,18 @@ jobs:
           git add docs/
           git commit -m "pdf: ${{ steps.d.outputs.date }}" || echo "no changes"
           git pull --rebase && git push
-      - uses: actions/configure-pages@v5
+      - id: pages
+        uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: docs }
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: 배포 재시도 대기
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: 카카오톡 발송
         env:
@@ -53,7 +62,7 @@ jobs:
         run: |
           sleep 20
           python scripts/kakao_send.py brief content/${{ steps.d.outputs.date }}.json \
-            "${{ steps.deploy.outputs.page_url }}briefs/${{ steps.d.outputs.date }}.pdf"
+            "${{ steps.pages.outputs.base_url }}/briefs/${{ steps.d.outputs.date }}.pdf"
       - name: 카카오 리프레시 토큰 자동 갱신
         if: always()
         env:
