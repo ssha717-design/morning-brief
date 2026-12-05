@@ -39,7 +39,7 @@ def series_stats(close) -> dict | None:
         return None
     last, prev = float(close.iloc[-1]), float(close.iloc[-2])
     week_base = float(close.iloc[-6]) if len(close) >= 6 else float(close.iloc[0])
-    month_base = float(close.iloc[0])
+    month_base = float(close.iloc[-22]) if len(close) >= 22 else float(close.iloc[0])
     pct = lambda a, b: round((a / b - 1) * 100, 2) if b else None
     return {
         "last": round(last, 4),
@@ -50,6 +50,8 @@ def series_stats(close) -> dict | None:
         "month_change_pct": pct(last, month_base),
         "as_of": str(close.index[-1].date()),
         "spark": [round(float(v), 4) for v in close.tolist()[-22:]],
+        # 이동평균선 (5·20·60 거래일 종가 평균)
+        **{f"ma{n}": round(float(close.iloc[-n:].mean()), 4) for n in (5, 20, 60) if len(close) >= n},
     }
 
 
@@ -58,7 +60,7 @@ def fetch_quotes(symbols: list[str]) -> dict[str, dict]:
     if not symbols:
         return out
     try:
-        df = yf.download(symbols, period="1mo", interval="1d", auto_adjust=False,
+        df = yf.download(symbols, period="6mo", interval="1d", auto_adjust=False,
                          progress=False, group_by="ticker", threads=True)
     except Exception as e:  # noqa: BLE001
         log_err(f"yfinance 다운로드 실패: {e}")

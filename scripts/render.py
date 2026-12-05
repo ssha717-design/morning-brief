@@ -328,14 +328,28 @@ def page_fx(d: Doc, data: dict, ct: dict) -> None:
         d.para(escape(ct["fx_comment"]), style(12, leading=20))
 
 
+def ma_trend(s: dict) -> tuple[str, HexColor] | None:
+    m5, m20, m60 = s.get("ma5"), s.get("ma20"), s.get("ma60")
+    if None in (m5, m20, m60):
+        return None
+    if m5 > m20 > m60:
+        return "정배열 · 상승 추세", UP
+    if m5 < m20 < m60:
+        return "역배열 · 하락 추세", DOWN
+    return "혼조 · 방향 탐색", FLAT
+
+
 def page_stocks(d: Doc, data: dict, ct: dict) -> None:
     d.new_page("관심 · 보유 종목", "전일 종가 기준")
+    d.para("이동평균선 = 최근 N거래일 종가의 평균. 주가가 선보다 <font color='#D93B3B'>위</font>면 그 기간 흐름이 강하고, "
+           "<font color='#2F6FEB'>아래</font>면 약하다는 뜻. %는 주가와 선의 거리.", style(9.5, color=SUB, leading=14), gap=10)
     notes = ct.get("stock_notes", {})
     holdings = set(data.get("holdings", []))
+    inner = W - 2 * M - 24
     for t, s in data.get("stocks", {}).items():
         note = escape(notes.get(t, ""))
-        h_note = d.para(note, style(10.5, leading=16, color=HexColor('#374151')), w=W - 2 * M - 24, draw=False) if note else 0
-        h = 62 + h_note
+        h_note = d.para(note, style(10.5, leading=16, color=HexColor('#374151')), w=inner, draw=False) if note else 0
+        h = 104 + h_note
         d.ensure(h + 10)
         top = d.y
         d.card(M, top, W - 2 * M, h)
@@ -352,15 +366,40 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
         c.drawString(M + 110, top - 26, f"${fnum(s['last'])}")
         c.setFillColor(color_for(s.get("change_pct")))
         c.setFont("KRB", 13)
-        c.drawString(M + 210, top - 26, f"{arrow(s.get('change_pct'))} {fpct(s.get('change_pct'))}")
+        c.drawString(M + 200, top - 26, f"{arrow(s.get('change_pct'))} {fpct(s.get('change_pct'))}")
         c.setFillColor(SUB)
         c.setFont("KR", 9)
         c.drawString(M + 110, top - 44, f"1주 {fpct(s.get('week_change_pct'))}   1개월 {fpct(s.get('month_change_pct'))}")
-        d.spark(W - M - 92, top - 46, 78, 28, s.get("spark"), color_for(s.get("change_pct")))
+        d.spark(W - M - 80, top - 46, 66, 28, s.get("spark"), color_for(s.get("change_pct")))
+        tr = ma_trend(s)
+        if tr:
+            c.setFillColor(tr[1])
+            c.setFont("KRB", 9)
+            c.drawString(M + 12, top - 44, tr[0])
+        # 이동평균선 3칸
+        cw = inner / 3
+        for i, n in enumerate((5, 20, 60)):
+            x = M + 12 + i * cw
+            ma = s.get(f"ma{n}")
+            c.setFillColor(white)
+            c.roundRect(x, top - 92, cw - 6, 38, 6, stroke=0, fill=1)
+            c.setFillColor(SUB)
+            c.setFont("KR", 8.5)
+            c.drawString(x + 8, top - 67, f"{n}일선")
+            if ma is None:
+                c.drawString(x + 8, top - 84, "데이터 부족")
+                continue
+            gap = (s["last"] / ma - 1) * 100
+            c.setFillColor(INK)
+            c.setFont("KRB", 10.5)
+            c.drawString(x + 8, top - 84, f"${fnum(ma)}")
+            c.setFillColor(color_for(gap))
+            c.setFont("KRB", 9)
+            c.drawRightString(x + cw - 12, top - 67, f"{'위' if gap > 0 else '아래'} {gap:+.1f}%")
         if note:
             p = Paragraph(note, style(10.5, leading=16, color=HexColor("#374151")))
-            _, hh = p.wrap(W - 2 * M - 24, H)
-            p.drawOn(c, M + 12, top - 56 - hh)
+            _, hh = p.wrap(inner, H)
+            p.drawOn(c, M + 12, top - 98 - hh)
         d.y = top - h - 10
 
 

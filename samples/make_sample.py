@@ -30,6 +30,18 @@ def q(start, vol, name=None, **extra):
     return d
 
 
+def stock(start, vol):
+    s = walk(start, vol, 70)
+    d = q(s[-23], vol)
+    d.update({"last": s[-1], "prev": s[-2], "change": round(s[-1] - s[-2], 4),
+              "change_pct": round((s[-1] / s[-2] - 1) * 100, 2),
+              "week_change_pct": round((s[-1] / s[-6] - 1) * 100, 2),
+              "month_change_pct": round((s[-1] / s[-22] - 1) * 100, 2), "spark": s[-22:]})
+    for n in (5, 20, 60):
+        d[f"ma{n}"] = round(sum(s[-n:]) / n, 4)
+    return d
+
+
 def y(start, name, explain):
     s = [round(start + random.gauss(0, 0.03) * i ** 0.5, 3) for i in range(22)]
     return {"last": s[-1], "prev": s[-2], "change": round(s[-1] - s[-2], 3),
@@ -51,7 +63,7 @@ for date, kind in (("2026-12-05", "daily"), ("2026-12-07", "weekly")):
         "fx": {"USDKRW": q(1465, 0.003, "원/달러", unit="원"),
                "JPYKRW": q(945, 0.004, "원/100엔", unit="원"),
                "USDJPY": q(155, 0.004, "엔/달러", unit="엔")},
-        "stocks": {"NVDA": q(182, 0.02), "AAPL": q(282, 0.012), "MSFT": q(485, 0.011), "TSLA": q(445, 0.03)},
+        "stocks": {t: stock(p0, v) for t, p0, v in (("NVDA", 182, 0.02), ("AAPL", 282, 0.012), ("MSFT", 485, 0.011), ("TSLA", 445, 0.03))},
         "watchlist": ["NVDA", "AAPL", "MSFT", "TSLA"], "holdings": ["NVDA"],
         "news": [], "ticker_news": {}, "calendar": {"today": [], "week": []}, "earnings": [], "errors": [],
     }
