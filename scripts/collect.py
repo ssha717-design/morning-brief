@@ -180,6 +180,38 @@ def parse_feed(url: str, name: str, limit: int, since: datetime) -> list[dict]:
     return items
 
 
+def fetch_ticker_news(t: str, limit: int, since: datetime) -> list[dict]:
+    """종목별 뉴스 (Yahoo Finance)."""
+    try:
+        raw = yf.Ticker(t).news or []
+    except Exception as e:  # noqa: BLE001
+        log_err(f"{t} 뉴스: {e}")
+        return []
+    items = []
+    for n in raw:
+        c = n.get("content", n)
+        title = c.get("title", "")
+        url = (c.get("canonicalUrl") or {}).get("url") or c.get("link", "")
+        prov = (c.get("provider") or {}).get("displayName") or c.get("publisher", "Yahoo Finance")
+        pub = None
+        if c.get("pubDate"):
+            try:
+                pub = datetime.fromisoformat(c["pubDate"].replace("Z", "+00:00"))
+            except ValueError:
+                pub = None
+        elif c.get("providerPublishTime"):
+            pub = datetime.fromtimestamp(c["providerPublishTime"], tz=timezone.utc)
+        if pub and pub < since:
+            continue
+        if title:
+            items.append({"title": clean(title, 200), "summary": clean(c.get("summary", "")),
+                          "url": url, "source": prov,
+                          "published_kst": pub.astimezone(KST).strftime("%m/%d %H:%M") if pub else ""})
+        if len(items) >= limit:
+            break
+    return items
+
+
 # ───────────────────────── 일정 ─────────────────────────
 def fetch_calendar(now_kst: datetime) -> dict:
     url = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
@@ -243,8 +275,14 @@ def main() -> None:
 
     indicators = {}
     treasury = fetch_treasury()
+    latest = max((q["as_of"] for q in quotes.values()), default="")
     for key, meta in cfg["indicators"].items():
-        d = treasury.get(key) or quotes.get(meta.get("symbol", ""))
+        d = treasury.get(key)
+        yq = quotes.get(meta.get("symbol", ""))
+        if yq and (not d or d["as_of"] < yq["as_of"]):  # 재무부 자료가 하루 늦으면 Yahoo 값 사용
+            d = yq
+        if d and d["as_of"] < latest:
+            d = {**d, "stale": True}
         if d:
             indicators[key] = {**d, "name": meta["name"], "unit": meta["unit"], "explain": meta["explain"]}
         else:
@@ -268,9 +306,8 @@ def main() -> None:
         news += parse_feed(f["url"], f["name"], cfg.get("news_per_feed", 8), since)
     ticker_news = {}
     for t in tickers:
-        time.sleep(2)  # 요청 간격 (429 방지)
-        q = f"https://news.google.com/rss/search?q={t}+stock+when:{'3d' if brief_type == 'weekly' else '1d'}&hl=en-US&gl=US&ceid=US:en"
-        ticker_news[t] = parse_feed(q, f"Google News ({t})", cfg.get("news_per_ticker", 3), since)
+        time.sleep(1)
+        ticker_news[t] = fetch_ticker_news(t, cfg.get("news_per_ticker", 3), since)
 
     data = {
         "kst_date": date,

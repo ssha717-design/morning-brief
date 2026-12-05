@@ -303,7 +303,7 @@ def page_indicators(d: Doc, data: dict, ct: dict) -> None:
         c = d.c
         c.setFillColor(SUB)
         c.setFont("KR", 10.5)
-        c.drawString(M + 12, top - 20, it["name"])
+        c.drawString(M + 12, top - 20, it["name"] + (f"  ({it['as_of'][5:].replace('-', '/')} 기준)" if it.get("stale") else ""))
         c.setFillColor(INK)
         c.setFont("KRB", 22)
         c.drawString(M + 12, top - 45, value)
