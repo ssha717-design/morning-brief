@@ -39,8 +39,7 @@ def stock(start, vol):
               "month_change_pct": round((s[-1] / s[-22] - 1) * 100, 2), "spark": s[-22:]})
     d.update({"m3_change_pct": round(random.gauss(5, 12), 2), "y1_change_pct": round(random.gauss(20, 30), 2),
               "y3_change_pct": round(random.gauss(80, 90), 2),
-              "all_change_pct": round(random.choice([850.5, 23500.0, 412000.0, 18750.0]), 2),
-              "all_since": random.choice(["1999-01-22", "1980-12-12", "1986-03-13", "2010-06-29"])})
+              "y5_change_pct": round(random.gauss(150, 150), 2)})
     for n in (5, 20, 60):
         d[f"ma{n}"] = round(sum(s[-n:]) / n, 4)
     return d

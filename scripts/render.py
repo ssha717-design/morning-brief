@@ -354,7 +354,7 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
     d.new_page("관심 · 보유 종목", "전일 종가 기준")
     d.para("이동평균선 = 최근 N거래일 종가의 평균. 주가가 선보다 <font color='#D93B3B'>위</font>면 그 기간 흐름이 강하고, "
            "<font color='#2F6FEB'>아래</font>면 약하다는 뜻. %는 주가와 선의 거리. "
-           "기간별 등락은 주가 기준(배당 제외), '전체'는 상장(데이터 시작) 이후.", style(9.5, color=SUB, leading=14), gap=10)
+           "기간별 등락은 주가 기준(배당 제외).", style(9.5, color=SUB, leading=14), gap=10)
     notes = ct.get("stock_notes", {})
     holdings = set(data.get("holdings", []))
     inner = W - 2 * M - 24
@@ -381,15 +381,13 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
         c.drawString(M + 200, top - 26, f"{arrow(s.get('change_pct'))} {fpct(s.get('change_pct'))}")
         # 기간별 등락 5칸
         periods = (("1주", "week_change_pct"), ("1개월", "month_change_pct"), ("3개월", "m3_change_pct"),
-                   ("1년", "y1_change_pct"), ("3년", "y3_change_pct"), ("전체", "all_change_pct"))
+                   ("1년", "y1_change_pct"), ("3년", "y3_change_pct"), ("5년", "y5_change_pct"))
         pw = inner / 6
         for i, (lab, k) in enumerate(periods):
             x = M + 12 + i * pw
             v = s.get(k)
             c.setFillColor(SUB)
             c.setFont("KR", 8.5)
-            if k == "all_change_pct" and s.get("all_since"):
-                lab = f"전체({s['all_since'][:4]}~)"
             c.drawCentredString(x + pw / 2, top - 64, lab)
             c.setFillColor(color_for(v))
             c.setFont("KRB", 10.5)
