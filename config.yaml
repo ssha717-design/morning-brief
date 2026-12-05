@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────
+# 모닝 브리핑 설정 파일
+# 종목·지표를 바꾸고 싶으면 이 파일만 고치면 됩니다.
+# ─────────────────────────────────────────────
+
+# 관심 종목 (티커만 표시)
+watchlist:
+  - NVDA
+  - AAPL
+  - MSFT
+  - TSLA
+
+# 보유 종목 (티커만 표시 — 공개 링크이므로 수량/금액은 넣지 않습니다)
+holdings: []
+
+# 미 증시 주요 지수
+indices:
+  "^GSPC": "S&P 500"
+  "^IXIC": "나스닥"
+  "^DJI": "다우존스"
+  "^SOX": "필라델피아 반도체"
+
+# 시장 지표 (초보자용 설명 포함)
+indicators:
+  US2Y:
+    name: "미 국채 2년물 금리"
+    unit: "%"
+    explain: "앞으로 1~2년 기준금리에 대한 시장의 예상. 오르면 '금리 인하가 늦어질 것'으로 본다는 뜻."
+  US10Y:
+    name: "미 국채 10년물 금리"
+    symbol: "^TNX"
+    unit: "%"
+    explain: "대출·주택담보 금리의 기준. 오르면 성장주(기술주)에 부담, 내리면 우호적."
+  DXY:
+    name: "달러인덱스"
+    symbol: "DX-Y.NYB"
+    unit: ""
+    explain: "주요 6개 통화 대비 달러 가치. 오르면 달러 강세 → 원화 약세(환율 상승) 경향."
+  VIX:
+    name: "VIX (공포지수)"
+    symbol: "^VIX"
+    unit: ""
+    explain: "향후 30일 S&P500 변동성 예상치. 20 아래면 평온, 30 위면 시장 불안이 큼."
+
+# 환율
+fx:
+  USDKRW:
+    name: "원/달러"
+    symbol: "KRW=X"
+    multiplier: 1
+    unit: "원"
+  JPYKRW:
+    name: "원/100엔"
+    symbol: "JPYKRW=X"
+    multiplier: 100
+    unit: "원"
+  USDJPY:
+    name: "엔/달러"
+    symbol: "JPY=X"
+    multiplier: 1
+    unit: "엔"
+
+# 뉴스 RSS
+news_feeds:
+  - name: "CNBC Markets"
+    url: "https://www.cnbc.com/id/20910258/device/rss/rss.html"
+  - name: "CNBC Top News"
+    url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+  - name: "MarketWatch"
+    url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+  - name: "WSJ Markets"
+    url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+
+news_per_feed: 8        # 피드당 최대 기사 수
+news_per_ticker: 3      # 종목당 Google News 기사 수

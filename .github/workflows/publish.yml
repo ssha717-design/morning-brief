@@ -1,0 +1,78 @@
+# ③ Claude가 content/YYYY-MM-DD.json 을 push 하면 → PDF 생성 → 웹 게시 → 카카오톡 발송
+name: publish-brief
+on:
+  push:
+    branches: [main]
+    paths: ["content/*.json"]
+  workflow_dispatch:
+    inputs:
+      date: { description: "YYYY-MM-DD (비우면 가장 최근)", required: false }
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: repo-write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q fonts-nanum && pip install -r requirements.txt
+      - name: 날짜 결정
+        id: d
+        run: |
+          D="${{ github.event.inputs.date }}"
+          [ -z "$D" ] && D=$(ls content/*.json | sort | tail -1 | xargs basename | sed 's/.json//')
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+      - run: python scripts/validate_content.py content/${{ steps.d.outputs.date }}.json
+      - run: python scripts/render.py ${{ steps.d.outputs.date }}
+      - name: 목록 페이지 & commit
+        run: |
+          python scripts/make_index.py
+          git config user.name "morning-brief-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/
+          git commit -m "pdf: ${{ steps.d.outputs.date }}" || echo "no changes"
+          git pull --rebase && git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: docs }
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: 카카오톡 발송
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+        run: |
+          sleep 20
+          python scripts/kakao_send.py brief content/${{ steps.d.outputs.date }}.json \
+            "${{ steps.deploy.outputs.page_url }}briefs/${{ steps.d.outputs.date }}.pdf"
+      - name: 카카오 리프레시 토큰 자동 갱신
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+        run: |
+          [ -f new_refresh_token.txt ] || exit 0
+          if [ -n "$GH_TOKEN" ]; then
+            gh secret set KAKAO_REFRESH_TOKEN < new_refresh_token.txt && echo "Secret 갱신 완료"
+          else
+            python scripts/kakao_send.py alert "카카오 토큰이 곧 만료됩니다. README의 '토큰 갱신' 순서대로 KAKAO_REFRESH_TOKEN 을 새로 넣어주세요."
+          fi
+          rm -f new_refresh_token.txt
+      - name: 실패 알림
+        if: failure()
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+        run: python scripts/kakao_send.py alert "PDF 생성/게시 단계에서 실패했습니다. GitHub Actions 로그를 확인해주세요."
