@@ -275,7 +275,7 @@ def main() -> None:
 
     indicators = {}
     treasury = fetch_treasury()
-    latest = max((q["as_of"] for q in quotes.values()), default="")
+    latest = max((quotes[s]["as_of"] for s in cfg["indices"] if s in quotes), default="")  # 지수 기준일
     for key, meta in cfg["indicators"].items():
         d = treasury.get(key)
         yq = quotes.get(meta.get("symbol", ""))
