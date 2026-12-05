@@ -349,7 +349,7 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
     for t, s in data.get("stocks", {}).items():
         note = escape(notes.get(t, ""))
         h_note = d.para(note, style(10.5, leading=16, color=HexColor('#374151')), w=inner, draw=False) if note else 0
-        h = 104 + h_note
+        h = 142 + h_note
         d.ensure(h + 10)
         top = d.y
         d.card(M, top, W - 2 * M, h)
@@ -367,10 +367,22 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
         c.setFillColor(color_for(s.get("change_pct")))
         c.setFont("KRB", 13)
         c.drawString(M + 200, top - 26, f"{arrow(s.get('change_pct'))} {fpct(s.get('change_pct'))}")
-        c.setFillColor(SUB)
-        c.setFont("KR", 9)
-        c.drawString(M + 110, top - 44, f"1주 {fpct(s.get('week_change_pct'))}   1개월 {fpct(s.get('month_change_pct'))}")
-        d.spark(W - M - 80, top - 46, 66, 28, s.get("spark"), color_for(s.get("change_pct")))
+        # 기간별 등락 5칸
+        periods = (("1주", "week_change_pct"), ("1개월", "month_change_pct"), ("3개월", "m3_change_pct"),
+                   ("1년", "y1_change_pct"), ("3년", "y3_change_pct"))
+        pw = inner / 5
+        for i, (lab, k) in enumerate(periods):
+            x = M + 12 + i * pw
+            v = s.get(k)
+            c.setFillColor(SUB)
+            c.setFont("KR", 8.5)
+            c.drawCentredString(x + pw / 2, top - 64, lab)
+            c.setFillColor(color_for(v))
+            c.setFont("KRB", 10.5)
+            c.drawCentredString(x + pw / 2, top - 79, fpct(v) if v is not None else "-")
+        c.setStrokeColor(LINE)
+        c.line(M + 12, top - 88, W - M - 12, top - 88)
+        d.spark(W - M - 80, top - 46, 66, 24, s.get("spark"), color_for(s.get("change_pct")))
         tr = ma_trend(s)
         if tr:
             c.setFillColor(tr[1])
@@ -382,24 +394,24 @@ def page_stocks(d: Doc, data: dict, ct: dict) -> None:
             x = M + 12 + i * cw
             ma = s.get(f"ma{n}")
             c.setFillColor(white)
-            c.roundRect(x, top - 92, cw - 6, 38, 6, stroke=0, fill=1)
+            c.roundRect(x, top - 132, cw - 6, 38, 6, stroke=0, fill=1)
             c.setFillColor(SUB)
             c.setFont("KR", 8.5)
-            c.drawString(x + 8, top - 67, f"{n}일선")
+            c.drawString(x + 8, top - 107, f"{n}일선")
             if ma is None:
-                c.drawString(x + 8, top - 84, "데이터 부족")
+                c.drawString(x + 8, top - 124, "데이터 부족")
                 continue
             gap = (s["last"] / ma - 1) * 100
             c.setFillColor(INK)
             c.setFont("KRB", 10.5)
-            c.drawString(x + 8, top - 84, f"${fnum(ma)}")
+            c.drawString(x + 8, top - 124, f"${fnum(ma)}")
             c.setFillColor(color_for(gap))
             c.setFont("KRB", 9)
-            c.drawRightString(x + cw - 12, top - 67, f"{'위' if gap > 0 else '아래'} {gap:+.1f}%")
+            c.drawRightString(x + cw - 12, top - 107, f"{'위' if gap > 0 else '아래'} {gap:+.1f}%")
         if note:
             p = Paragraph(note, style(10.5, leading=16, color=HexColor("#374151")))
             _, hh = p.wrap(inner, H)
-            p.drawOn(c, M + 12, top - 98 - hh)
+            p.drawOn(c, M + 12, top - 138 - hh)
         d.y = top - h - 10
 
 

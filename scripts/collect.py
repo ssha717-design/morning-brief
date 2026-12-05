@@ -52,15 +52,29 @@ def series_stats(close) -> dict | None:
         "spark": [round(float(v), 4) for v in close.tolist()[-22:]],
         # 이동평균선 (5·20·60 거래일 종가 평균)
         **{f"ma{n}": round(float(close.iloc[-n:].mean()), 4) for n in (5, 20, 60) if len(close) >= n},
+        # 기간별 등락 (달력 기준: 해당 날짜 이전 마지막 거래일 종가 대비)
+        **period_returns(close),
     }
 
 
-def fetch_quotes(symbols: list[str]) -> dict[str, dict]:
+def period_returns(close) -> dict:
+    import pandas as pd
+    out = {}
+    last_dt, last = close.index[-1], float(close.iloc[-1])
+    for key, months in (("m3_change_pct", 3), ("y1_change_pct", 12), ("y3_change_pct", 36)):
+        target = last_dt - pd.DateOffset(months=months)
+        base = close[close.index <= target]
+        if len(base):  # 상장 기간이 짧으면 생략
+            out[key] = round((last / float(base.iloc[-1]) - 1) * 100, 2)
+    return out
+
+
+def fetch_quotes(symbols: list[str], period: str = "6mo") -> dict[str, dict]:
     out: dict[str, dict] = {}
     if not symbols:
         return out
     try:
-        df = yf.download(symbols, period="6mo", interval="1d", auto_adjust=False,
+        df = yf.download(symbols, period=period, interval="1d", auto_adjust=False,
                          progress=False, group_by="ticker", threads=True)
     except Exception as e:  # noqa: BLE001
         log_err(f"yfinance 다운로드 실패: {e}")
@@ -208,8 +222,9 @@ def main() -> None:
 
     ind_syms = {k: v["symbol"] for k, v in cfg["indicators"].items() if v.get("symbol")}
     fx_syms = {k: v["symbol"] for k, v in cfg["fx"].items()}
-    all_syms = list(cfg["indices"]) + list(ind_syms.values()) + list(fx_syms.values()) + tickers
+    all_syms = list(cfg["indices"]) + list(ind_syms.values()) + list(fx_syms.values())
     quotes = fetch_quotes(all_syms)
+    quotes.update(fetch_quotes(tickers, period="3y"))  # 종목은 3년치 (3개월·1년·3년 등락용)
 
     indicators = {}
     treasury = fetch_treasury()
