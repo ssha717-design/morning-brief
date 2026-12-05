@@ -472,7 +472,7 @@ def page_sources(d: Doc, data: dict, ct: dict) -> None:
     d.y -= 6
     d.section("자료 출처")
     d.para("시세: Yahoo Finance · 금리: 미 재무부(U.S. Treasury) · 일정: Forex Factory · "
-           "뉴스: CNBC, MarketWatch, WSJ, Google News · 글: Claude(AI) 작성", style(9.5, color=SUB, leading=15))
+           "뉴스: CNBC, MarketWatch, WSJ, Yahoo Finance · 글: Claude(AI) 작성", style(9.5, color=SUB, leading=15))
     if data.get("errors"):
         d.para("수집 중 일부 항목 누락: " + escape(", ".join(data["errors"][:6])), style(8.5, color=SUB))
 

@@ -72,4 +72,4 @@ news_feeds:
     url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
 
 news_per_feed: 8        # 피드당 최대 기사 수
-news_per_ticker: 3      # 종목당 Google News 기사 수
+news_per_ticker: 3      # 종목당 Yahoo Finance 기사 수
