@@ -1,7 +1,7 @@
 {
  "kst_date": "2026-12-05",
  "brief_type": "daily",
- "generated_at_kst": "2026-12-05 13:02",
+ "generated_at_kst": "2026-12-05 13:04",
  "indices": {
   "^GSPC": {
    "last": 7297.0698,
@@ -190,43 +190,48 @@
     4.86
    ],
    "source": "U.S. Treasury",
+   "stale": true,
    "name": "미 국채 2년물 금리",
    "unit": "%",
    "explain": "앞으로 1~2년 기준금리에 대한 시장의 예상. 오르면 '금리 인하가 늦어질 것'으로 본다는 뜻."
   },
   "US10Y": {
-   "last": 5.08,
-   "prev": 5.07,
-   "change": 0.01,
-   "change_bp": 1.0,
-   "week_change_bp": 23.0,
-   "month_change_bp": 17.0,
-   "as_of": "2026-12-03",
+   "last": 5.022,
+   "prev": 5.076,
+   "change": -0.054,
+   "change_pct": -1.06,
+   "week_change_pct": 1.74,
+   "month_change_pct": 2.62,
+   "as_of": "2026-12-04",
    "spark": [
-    4.91,
-    4.95,
-    4.9,
-    4.84,
-    4.86,
-    4.88,
-    4.98,
-    5.1,
-    5.15,
-    5.12,
-    5.1,
-    5.07,
-    5.04,
-    4.92,
-    4.92,
-    4.91,
-    4.85,
-    4.94,
-    4.93,
-    5.06,
-    5.07,
-    5.08
+    4.894,
+    4.837,
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022
    ],
-   "source": "U.S. Treasury",
+   "ma5": 5.0302,
+   "ma20": 4.9986,
+   "ma60": 5.0596,
+   "m3_change_pct": 4.97,
+   "stale": true,
    "name": "미 국채 10년물 금리",
    "unit": "%",
    "explain": "대출·주택담보 금리의 기준. 오르면 성장주(기술주)에 부담, 내리면 우호적."
@@ -267,6 +272,7 @@
    "ma20": 103.7013,
    "ma60": 102.2194,
    "m3_change_pct": 5.83,
+   "stale": true,
    "name": "달러인덱스",
    "unit": "",
    "explain": "주요 6개 통화 대비 달러 가치. 오르면 달러 강세 → 원화 약세(환율 상승) 경향."
@@ -307,6 +313,7 @@
    "ma20": 23.187,
    "ma60": 19.2228,
    "m3_change_pct": 49.14,
+   "stale": true,
    "name": "VIX (공포지수)",
    "unit": "",
    "explain": "향후 30일 S&P500 변동성 예상치. 20 아래면 평온, 30 위면 시장 불안이 큼."
@@ -750,10 +757,98 @@
   }
  ],
  "ticker_news": {
-  "NVDA": [],
-  "AAPL": [],
-  "MSFT": [],
-  "TSLA": []
+  "NVDA": [
+   {
+    "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+    "summary": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
+    "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 09:26"
+   },
+   {
+    "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+    "summary": "Nvidia's situation gets even worse.",
+    "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 08:29"
+   },
+   {
+    "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+    "summary": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
+    "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 07:23"
+   }
+  ],
+  "AAPL": [
+   {
+    "title": "Three money managers who won't touch crypto, and one who will",
+    "summary": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takea",
+    "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 03:52"
+   },
+   {
+    "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+    "summary": "Buffett learned to see Apple as a business whose customers he could understand.",
+    "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/",
+    "source": "Motley Fool",
+    "published_kst": "12/05 09:42"
+   },
+   {
+    "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+    "summary": "Standard Chartered revises Bitcoin’s price targets through 2030.",
+    "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats",
+    "source": "TheStreet",
+    "published_kst": "12/05 09:06"
+   }
+  ],
+  "MSFT": [
+   {
+    "title": "OpenAI's miss exposes the AI trade's concentration problem",
+    "summary": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions",
+    "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 07:11"
+   },
+   {
+    "title": "Three money managers who won't touch crypto, and one who will",
+    "summary": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takea",
+    "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 03:52"
+   },
+   {
+    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't st",
+    "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 00:17"
+   }
+  ],
+  "TSLA": [
+   {
+    "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
+    "summary": "One of Tesla's (TSLA) biggest upcoming products still doesn't have a reveal date.",
+    "url": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 02:09"
+   },
+   {
+    "title": "What a combined Tesla and SpaceX would look like in one chart",
+    "summary": "Tesla and SpaceX, together worth about $3.6 trillion, are still in talks to merge. Their latest results show what Tesla shareholders would be buying into.",
+    "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
+    "source": "Yahoo Finance",
+    "published_kst": "12/05 01:21"
+   },
+   {
+    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+    "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't st",
+    "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
+    "source": "Yahoo Finance Video",
+    "published_kst": "12/05 00:17"
+   }
+  ]
  },
  "calendar": {
   "today": [],
@@ -842,10 +937,5 @@
    "date": "2027-02-24"
   }
  ],
- "errors": [
-  "RSS Google News (NVDA): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=NVDA+stock+when:1d&hl=en-US&gl=US&ceid=US:en",
-  "RSS Google News (AAPL): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AAPL+stock+when:1d&hl=en-US&gl=US&ceid=US:en",
-  "RSS Google News (MSFT): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=MSFT+stock+when:1d&hl=en-US&gl=US&ceid=US:en",
-  "RSS Google News (TSLA): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=TSLA+stock+when:1d&hl=en-US&gl=US&ceid=US:en"
- ]
+ "errors": []
 }
