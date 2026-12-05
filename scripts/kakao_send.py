@@ -42,7 +42,7 @@ def access_token() -> str:
     return j["access_token"]
 
 
-def send(text: str, url: str | None = None, button: str = "PDF 보기") -> None:
+def send(text: str, url: str | None = None, button: str = "브리핑 보기") -> None:
     tpl = {"object_type": "text", "text": text[:200],
            "link": {"web_url": url or "https://www.kakao.com", "mobile_web_url": url or "https://www.kakao.com"}}
     if url:

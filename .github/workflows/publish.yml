@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get install -y -q fonts-nanum && pip install -r requirements.txt
+      - run: sudo apt-get install -y -q fonts-nanum poppler-utils && pip install -r requirements.txt
       - name: 날짜 결정
         id: d
         run: |
@@ -35,6 +35,7 @@ jobs:
       - run: python scripts/render.py ${{ steps.d.outputs.date }}
       - name: 목록 페이지 & commit
         run: |
+          python scripts/make_viewer.py ${{ steps.d.outputs.date }}
           python scripts/make_index.py
           git config user.name "morning-brief-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -62,7 +63,7 @@ jobs:
         run: |
           sleep 20
           python scripts/kakao_send.py brief content/${{ steps.d.outputs.date }}.json \
-            "${{ steps.pages.outputs.base_url }}/briefs/${{ steps.d.outputs.date }}.pdf"
+            "${{ steps.pages.outputs.base_url }}/briefs/${{ steps.d.outputs.date }}.html"
       - name: 카카오 리프레시 토큰 자동 갱신
         if: always()
         env:
