@@ -5,10 +5,14 @@
 
 # 관심 종목 (티커만 표시)
 watchlist:
-  - NVDA
-  - AAPL
-  - MSFT
-  - TSLA
+  - NVDA   # 엔비디아
+  - QLD    # 나스닥100 2배 ETF
+  - ANT    # 앤트로픽 (2026-11 상장)
+  - SPCX   # 스페이스X (2026-06 상장)
+  - AAPL   # 애플
+  - PLTR   # 팔란티어
+  - MU     # 마이크론
+  - TSM    # TSMC (미국 ADR)
 
 # 보유 종목 (티커만 표시 — 공개 링크이므로 수량/금액은 넣지 않습니다)
 holdings: []
