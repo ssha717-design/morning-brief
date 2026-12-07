@@ -1,8 +1,11 @@
-# ① 06:40 KST (월~토) — 숫자·뉴스·일정 수집 → data/YYYY-MM-DD.json
+# ① 06:20 KST (월~토) — 숫자·뉴스·일정 수집 → data/YYYY-MM-DD.json
+#    GitHub 예약 실행은 자주 늦거나 빠지므로 06:50·07:30에 예비 실행. 이미 수집됐으면 건너뜀.
 name: collect-data
 on:
   schedule:
-    - cron: "40 21 * * 0-5"   # UTC 기준 = 한국시간 월~토 06:40
+    - cron: "20 21 * * 0-5"   # UTC 기준 = 한국시간 월~토 06:20
+    - cron: "50 21 * * 0-5"   # 예비 06:50
+    - cron: "30 22 * * 0-5"   # 예비 07:30
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,14 +16,25 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: 오늘 데이터가 이미 있으면 건너뛰기 (예약 실행만)
+        id: chk
+        run: |
+          D=$(TZ=Asia/Seoul date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "data/$D.json" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"; echo "이미 수집됨: data/$D.json"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.chk.outputs.skip != '1'
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
+        if: steps.chk.outputs.skip != '1'
       - run: python scripts/collect.py
+        if: steps.chk.outputs.skip != '1'
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.chk.outputs.skip != '1'
         with: { name: data, path: data/, if-no-files-found: ignore }
       - name: commit data
+        if: steps.chk.outputs.skip != '1'
         run: |
           git config user.name "morning-brief-bot"
           git config user.email "actions@users.noreply.github.com"

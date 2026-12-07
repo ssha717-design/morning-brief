@@ -6,9 +6,9 @@
 ## 순서
 1. 오늘 한국 날짜(Asia/Seoul)의 `data/YYYY-MM-DD.json`을 읽는다.
    - 파일이 없으면: 데이터 수집(GitHub Actions 예약 실행)이 늦어진 것일 수 있으니 바로 끝내지 않는다.
-     `git fetch origin main` 후 `origin/main`에 파일이 생겼는지 **2분 간격으로 최대 60분**까지 다시 확인한다.
+     `git fetch origin main` 후 `origin/main`에 파일이 생겼는지 2분 간격으로 다시 확인한다 (기다리는 시간은 예약 작업 지시문을 따른다).
      파일이 생기면 `git reset --hard origin/main`으로 받아서 평소대로 진행한다.
-   - 60분을 기다려도 없으면: `content/YYYY-MM-DD.json`을 만들지 말고 `status/YYYY-MM-DD.txt`에
+   - 정해진 시간을 기다려도 없으면: `content/YYYY-MM-DD.json`을 만들지 말고 `status/YYYY-MM-DD.txt`에
      `missing-data`라고 써서 push 하고 끝낸다. (발송 감시 워크플로가 실패 알림을 보낸다)
 2. `brief_type`이 `weekly`(월요일)인지 `daily`인지 확인한다.
 3. **웹 검색은 최대 5회**까지만 한다. 용도:
