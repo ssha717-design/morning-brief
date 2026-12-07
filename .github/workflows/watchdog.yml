@@ -1,8 +1,8 @@
-# ④ 08:20 KST (월~토) — 오늘 브리핑이 안 나갔으면 카카오톡으로 알림
+# ④ 08:40 KST (월~토) — 오늘 브리핑이 안 나갔으면 카카오톡으로 알림
 name: watchdog
 on:
   schedule:
-    - cron: "20 23 * * 0-5"   # UTC 기준 = 한국시간 월~토 08:20
+    - cron: "40 23 * * 0-5"   # UTC 기준 = 한국시간 월~토 08:40
   workflow_dispatch:
 jobs:
   check:
