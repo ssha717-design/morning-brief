@@ -1,0 +1,71 @@
+{
+  "kst_date": "2026-12-12",
+  "brief_type": "daily",
+  "kakao_text": "↗️ 미 증시 혼조: 나스닥 +1.09%, S&P500 +0.28%, 다우 -0.31%\n반도체지수 +4.24% 반등, 마이크론 +6.62%\n스페이스X +3.98%로 주간 +9.66%\n금리 하락, VIX 23.25로 진정",
+  "ai_comment": "급락 다음 날, 반도체가 이끈 숨 고르기 반등",
+  "quote": {
+    "text_ko": "젠슨 황은 오직 한 가지에만 집중했다. 나라보다 돈이었다.",
+    "text_en": "Jensen Huang was focused on one thing: cash over country.",
+    "speaker": "조시 고트하이머 (Josh Gottheimer)",
+    "role": "미 하원의원, 하원 정보위원회 위원",
+    "source": "CNBC",
+    "date": "2026-12-11",
+    "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+  },
+  "market_summary": "금요일 미 증시는 전날 급락 이후 엇갈린 흐름을 보였습니다. 반도체지수가 4.24% 반등하며 나스닥이 1.09% 올랐고, S&P500은 0.28% 상승, 다우는 0.31% 하락했습니다. 국채 금리가 내리고 공포지수(VIX)도 23.25로 11.36% 떨어지며 불안이 다소 가라앉았습니다. 다만 한 주 전체로는 S&P500 -3.16%, 다우 -3.48%, 나스닥 -2.48%로 큰 폭의 주간 하락을 기록했습니다.",
+  "news": [
+    {
+      "title_ko": "반도체주 반등 시도…엔비디아 안정 조짐",
+      "summary_ko": "금요일 반도체 업종이 반등을 시도했고, 엔비디아 주가도 진정되는 모습을 보였습니다.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html"
+    },
+    {
+      "title_ko": "엔비디아, 칩 우회 반출 막으려 공급 방식 바꾼다",
+      "summary_ko": "새 칩 공급 방식을 바꿔 중국 등으로의 우회 반출을 단속하겠다는 계획입니다. 한 애널리스트는 2028 회계연도 매출에 '소폭' 타격을 예상했습니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "하원 정보위원 \"젠슨 황, 나라보다 돈\"…수출 통제 준수 우려",
+      "summary_ko": "고트하이머 의원은 엔비디아 칩이 미국 수출 통제를 제대로 지키고 있는지 우려를 나타냈습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+    },
+    {
+      "title_ko": "미국, 이란 해상 봉쇄 시 중동 긴장 고조 가능성",
+      "summary_ko": "군사적 충돌이 커지면 유가 하락을 이끈 공급 전망이 뒤집힐 수 있다는 분석입니다. 유가와 물가에 영향을 줄 수 있는 변수입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+    },
+    {
+      "title_ko": "퇴직연금 운용사 프린시펄, 사이버 사고로 401(k) 접속 9일째 막혀",
+      "summary_ko": "미국 대형 퇴직연금(401(k)) 운용사의 시스템 장애가 이어지며 주가가 급락했습니다. 금융권 보안 리스크가 부각됐습니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.74%로 4bp 하락. 추가 인상 부담이 조금 줄었다는 시장의 시각.",
+    "US10Y": "4.88%로 5bp 하락. 5% 아래로 더 내려와 기술주에는 우호적인 흐름.",
+    "DXY": "105.493으로 0.17% 하락. 전날 급등 뒤 숨 고르기지만 20일·60일 평균보다 높아 달러 강세는 유지.",
+    "VIX": "23.25로 11.36% 하락. 전날 급등이 일부 진정됐지만 여전히 20 위라 경계가 필요."
+  },
+  "fx_comment": "원/달러는 1,324.97원으로 0.6% 올라 한 주간 0.65% 상승했습니다. 20일 평균(약 1,330원)보다는 낮아 한 달 흐름은 여전히 원화 강세 쪽입니다. 원/100엔은 818.8원으로 큰 변화가 없습니다.",
+  "stock_notes": {
+    "NVDA": "1.56% 오른 127.53달러. 아직 5일선(129.33)·20일선·60일선 아래라 하락 추세 속 소폭 반등. 칩 공급 방식 변경에 따른 매출 영향에 주목.",
+    "QLD": "나스닥 반등에 2.48% 오른 69.11달러. 5일선(70.02) 바로 아래로, 회복 여부가 단기 방향을 가를 수 있음.",
+    "ANT": "4.68% 오른 121.64달러로 5일선(117.76)을 다시 넘어서며 단기 반등 신호.",
+    "SPCX": "3.98% 오른 144.76달러로 한 주간 9.66% 상승. 5일·20일·60일선(144.66)을 모두 넘어서며 강세. 브로드컴의 '다섯 번째 AI 칩 고객'으로 거론되기도.",
+    "AAPL": "0.81% 내린 338.65달러로 5일·20일·60일선 모두 아래. 단기 약세 흐름이 이어짐.",
+    "PLTR": "0.57% 내린 179.83달러. 5일·60일선 아래지만 20일선(169.93) 위는 유지. 금리 부담이 주가를 누르고 있다는 분석.",
+    "MU": "6.62% 오른 756.75달러로 5일·20일선(약 698~710달러)을 크게 웃돌며 반등. 번스타인의 목표가 하향 속에서도 12/17 실적 기대가 이어짐.",
+    "TSM": "2.07% 오른 330.97달러. 5일선(335.02)·20일선 아래로 아직 약세 구간에서의 반등."
+  },
+  "calendar_today": [],
+  "calendar_month": [
+    {"date": "12/17(목) 미국", "title_ko": "마이크론(MU) 실적 발표", "why": "AI 메모리 수요를 확인할 관심종목 실적. 반도체 투자심리의 분기점."},
+    {"date": "12/21(월)", "title_ko": "S&P500 편입 변경(셰니에르·로이반트)", "why": "편입 종목은 인덱스 펀드 매수로 수급 변화가 생길 수 있음."}
+  ],
+  "weekly": null
+}
