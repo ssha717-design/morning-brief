@@ -1,0 +1,76 @@
+{
+  "kst_date": "2026-12-22",
+  "brief_type": "daily",
+  "kakao_text": "📈 미 증시 4일 연속 상승: S&P500 +0.66%, 나스닥 +0.52%\n하원도 AI 칩 수출통제 법안 통과→트럼프 서명만 남아\n10년물 금리 5.02%로 5% 재돌파\n앤트로픽 -4.24%, 나스닥100 편입 첫날 약세",
+  "ai_comment": "연말 상승 이어갔지만 금리 5% 복귀는 부담",
+  "quote": {
+    "text_ko": "여러분의 신뢰를 되찾기 위해 쉬지 않고 일하겠습니다.",
+    "text_en": "I will work tirelessly to earn back your trust.",
+    "speaker": "젠슨 황 (Jensen Huang)",
+    "role": "엔비디아 CEO",
+    "source": "CNBC",
+    "date": "2026-12-21",
+    "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  "market_summary": "연휴 주간 첫날인 월요일, 미 증시는 4거래일 연속 올랐습니다. S&P500 +0.66%, 나스닥 +0.52%, 다우 +0.45%로 마감해 '산타 랠리' 기대를 이어갔습니다. 다만 반도체지수는 0.67% 내렸고, 앤트로픽은 나스닥100 편입 첫날 4.24% 떨어졌습니다. 이번 주 물가 지표를 앞두고 10년물 국채 금리가 5.02%로 다시 5%를 넘었고, 공포지수(VIX)는 17로 낮게 유지됐습니다.",
+  "news": [
+    {
+      "title_ko": "하원도 AI 칩 수출통제 법안 통과…트럼프 서명만 남아",
+      "summary_ko": "엔비디아 사태 이후 중국의 첨단 AI 칩 접근을 막으려는 법안이 상·하원을 모두 통과했습니다. 반도체 기업의 해외 판매에 영향을 줄 수 있습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "title_ko": "젠슨 황, 직원들에게 연말 편지 \"신뢰 되찾겠다\"",
+      "summary_ko": "젠슨 황 엔비디아 CEO가 자신의 잘못을 인정하며 신뢰 회복을 위해 노력하겠다는 편지를 보냈습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+    },
+    {
+      "title_ko": "미 10년물 국채 금리 5% 재돌파…연휴 앞두고 상승한 이유",
+      "summary_ko": "이번 주 핵심 물가 지표(PCE)와 짧은 거래 주간을 앞두고 국채 금리가 다시 올랐습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    },
+    {
+      "title_ko": "앤트로픽, 시총 2조 달러 돌파 하루 만에 다시 아래로",
+      "summary_ko": "나스닥100 편입 첫날이었지만 상장 이후 가장 나쁜 하루를 보낼 뻔했고, 낙폭을 줄였지만 하락 마감했습니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "알파벳, 잇단 AI 출시로 주가 반등",
+      "summary_ko": "제미나이 에이전트와 새 AI 모델 출시가 이어지며 부진했던 올해 흐름을 바꾸고 있다는 평가입니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.86%로 5bp 상승. 물가 지표를 앞두고 금리 인상 경계감이 다시 커짐.",
+    "US10Y": "5.02%로 4bp 올라 다시 5% 위로. 성장주(기술주)에 부담이 될 수 있는 수준.",
+    "DXY": "106.188로 0.1% 소폭 하락. 20일·60일 평균보다 높아 달러 강세 기조는 유지.",
+    "VIX": "17로 2.24% 하락. 한 주간 30.92% 내려 시장이 평온한 상태."
+  },
+  "fx_comment": "원/달러는 1,333.29원으로 0.41% 내려(원화 강세) 5일 평균(약 1,338원)보다 낮아졌습니다. 원/100엔은 822.5원으로 0.79% 내렸습니다.",
+  "stock_notes": {
+    "NVDA": "0.16% 오른 141.44달러로 20일선(140.19) 위를 지킴. 한 주간 14.42% 반등했지만 60일선(182.40)과는 거리가 멀어, 2027년 '역풍이 많다'는 신중론도 나옴.",
+    "QLD": "0.42% 오른 77.42달러로 한 주간 15.12% 상승. 5일·20일선(약 72달러) 위 강세.",
+    "ANT": "나스닥100 편입 첫날 4.24% 내린 148.5달러. 5일·20일선 위는 유지. 같은 날 새 AI 모델(Claude Opus 5.6·Sonnet 5.6)을 출시.",
+    "SPCX": "1.45% 내린 151.77달러. 스타십 16차 비행을 연료 누출 지연 뒤 발사했고, 5일·20일·60일선 위는 유지.",
+    "AAPL": "1.26% 오른 342.01달러로 5일선(332.55) 위. 20일·60일선(약 344달러) 회복이 다음 고비.",
+    "PLTR": "1.36% 오른 207.04달러로 한 주간 17.71% 상승, 시가총액 5,000억 달러 돌파. 5일·20일·60일선 모두 위 강세.",
+    "MU": "0.79% 내린 800달러로 5일선(802.25) 근처. 20일선 위지만 60일선(833.03) 아래로, '이익 정점' 우려도 제기됨.",
+    "TSM": "0.84% 오른 358.04달러로 5일·20일선(약 344~349달러) 위. 수출통제 법안 영향에 주목."
+  },
+  "calendar_today": [
+    {"time": "내일 00:00", "title_ko": "컨퍼런스보드 소비자신뢰지수", "why": "예상 101.6(이전 103.3). 연말 소비 심리를 가늠할 지표."}
+  ],
+  "calendar_month": [
+    {"date": "12/23(수) 22:30", "title_ko": "근원 PCE 물가지수(전월 대비)", "why": "예상 0.2%(이전 0.3%). 연준이 가장 중시하는 물가 지표."},
+    {"date": "12/23(수) 22:30", "title_ko": "3분기 GDP 확정치", "why": "예상 4.3%(이전 4.3%). 미국 경제 성장 속도를 확인."},
+    {"date": "12/25(금)", "title_ko": "크리스마스 미국 증시 휴장", "why": "휴장 전후 거래가 얇아 작은 뉴스에도 가격이 크게 움직일 수 있음."},
+    {"date": "1/1(금)", "title_ko": "신정 미국 증시 휴장", "why": "연말연시 거래량 감소에 유의."},
+    {"date": "1/14(목) 미국", "title_ko": "TSMC 실적 발표", "why": "관심종목. AI 반도체 수요를 확인할 새해 첫 대형 실적."}
+  ],
+  "weekly": null
+}
