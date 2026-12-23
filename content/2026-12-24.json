@@ -1,0 +1,73 @@
+{
+  "kst_date": "2026-12-24",
+  "brief_type": "daily",
+  "kakao_text": "🎄 미 증시 소폭 상승: 다우 +0.62%, S&P500 +0.4%\n근원 PCE 물가 3년 만에 최고 상승률\n미·중 무역 휴전 6개월 연장\n오늘 밤 조기 폐장, 25일 크리스마스 휴장",
+  "ai_comment": "물가 부담 속에서도 연말 랠리 이어간 하루",
+  "quote": {
+    "text_ko": "(엔비디아·코어위브 주가가) 무시하기엔 너무 싸졌다.",
+    "text_en": "too cheap to ignore",
+    "speaker": "브래드 거스트너 (Brad Gerstner)",
+    "role": "알티미터 캐피털 CEO",
+    "source": "CNBC",
+    "date": "2026-12-23",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+  },
+  "market_summary": "수요일 미 증시는 소폭 올랐습니다. 다우 +0.62%, S&P500 +0.4%, 나스닥 +0.05%로 마감했고, 반도체지수는 2.91% 내렸습니다. 연준이 가장 중시하는 근원 PCE 물가가 3년 만에 가장 빠르게 올랐다는 소식에 장중 조심스러운 분위기였지만, 미·중 무역 휴전 연장 소식이 부담을 덜었습니다. 공포지수(VIX)는 15.68로 더 내려와 한 주간 38.27% 떨어졌습니다.",
+  "news": [
+    {
+      "title_ko": "근원 물가 3년 만에 최고 상승률…연준 선호 지표(PCE)",
+      "summary_ko": "식품·에너지를 뺀 근원 PCE 물가가 3년 만에 가장 빠르게 올랐습니다. 연준의 추가 금리 인상 가능성을 키우는 지표입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+      "title_ko": "미·중 무역 휴전 6개월 연장…트럼프는 AI 칩 수출법 검토 중",
+      "summary_ko": "양국이 무역 휴전을 7월 10일까지 늘리기로 했습니다. 트럼프 대통령은 의회를 통과한 AI 칩 수출통제 법안 서명을 저울질하고 있습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+      "title_ko": "알티미터 거스트너 \"엔비디아·코어위브, 무시하기엔 너무 싸졌다\"",
+      "summary_ko": "5월에 AI 투자 비중을 줄였던 거스트너가 큰 폭의 하락 이후 다시 매수에 나섰다고 밝혔습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+    },
+    {
+      "title_ko": "앤트로픽 10% 급등, 다시 시총 2조 달러…\"2027년 더 오를 길 있다\"",
+      "summary_ko": "애널리스트들이 내년 추가 상승 경로를 제시하며 주가가 크게 반등했습니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "미 증시, 크리스마스 이브 조기 폐장·성탄절 휴장",
+      "summary_ko": "24일(현지시간)은 오후 1시에 일찍 문을 닫고, 25일은 하루 쉽니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.86%로 1bp 상승. 근원 물가 가속에 금리 인상 경계가 이어짐.",
+    "US10Y": "5.03%로 1bp 상승. 5% 위에 머물러 기술주에 부담.",
+    "DXY": "106.344로 0.17% 상승. 20일·60일 평균보다 높아 달러 강세 유지.",
+    "VIX": "15.68로 7.76% 하락. 한 주간 38.27% 내려 시장이 매우 평온한 상태."
+  },
+  "fx_comment": "원/달러는 1,336.9원으로 0.4% 올랐지만 한 주간으로는 0.3% 내렸습니다. 원/100엔은 823.9원으로 큰 변화가 없습니다.",
+  "stock_notes": {
+    "NVDA": "0.45% 내린 140.81달러. 5일·20일선(약 137~139달러) 위를 지키며 한 주간 18.11% 반등. 60일선(180.93)과는 아직 거리가 멂.",
+    "QLD": "0.48% 내린 77.05달러로 5일·20일선 위 유지. 한 주간 16.62% 상승.",
+    "ANT": "2.97% 오른 152.91달러로 5일선(145.08)을 다시 넘어섬. 의원 두 명의 앤트로픽 주식 매수 공시도 화제.",
+    "SPCX": "2.07% 오른 154.91달러로 5일·20일·60일선 모두 위 강세. 스타십 이중 회수 성공 효과.",
+    "AAPL": "0.12% 오른 342.43달러. 5일선 위지만 20일·60일선(약 344달러) 바로 아래.",
+    "PLTR": "0.38% 오른 207.83달러로 5일·20일·60일선 모두 위 강세. JP모건의 긍정적 시각 보도.",
+    "MU": "3.62% 내린 771.03달러로 5일선(807.8)·60일선 아래. 20일선(728.93) 위는 유지. 올해 상승률 170%로 대표 수혜주.",
+    "TSM": "2.29% 내린 349.85달러로 5일선(350.68) 바로 아래, 20일선(348.14) 근처에서 방향을 탐색 중."
+  },
+  "calendar_today": [],
+  "calendar_month": [
+    {"date": "12/25(금) 03:00", "title_ko": "미국 증시 크리스마스 이브 조기 폐장", "why": "현지 오후 1시에 일찍 끝나 거래량이 적고 움직임이 과장될 수 있음."},
+    {"date": "12/25(금)", "title_ko": "크리스마스 미국 증시 휴장", "why": "연휴로 하루 쉼."},
+    {"date": "1/1(금)", "title_ko": "신정 미국 증시 휴장", "why": "연말연시 거래량 감소에 유의."},
+    {"date": "1/14(목) 미국", "title_ko": "TSMC 실적 발표", "why": "관심종목. 수출 규제 이후 AI 반도체 수요를 확인할 새해 첫 대형 실적."}
+  ],
+  "weekly": null
+}
