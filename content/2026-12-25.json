@@ -1,0 +1,64 @@
+{
+  "kst_date": "2026-12-25",
+  "brief_type": "daily",
+  "kakao_text": "🎄 크리스마스 이브 조기 폐장, 3대 지수 상승\n다우 +0.86%, S&P500 +0.71%, 나스닥 +0.63%\n애플 시총 1위 복귀, VIX 14.82로 더 낮아져\n오늘 미 증시 휴장",
+  "ai_comment": "조용한 연휴 장 속 산타 랠리 이어져",
+  "quote": null,
+  "market_summary": "크리스마스 이브로 일찍 문을 닫은 수요일(현지 24일) 미 증시는 소폭 올랐습니다. 다우 +0.86%, S&P500 +0.71%, 나스닥 +0.63%로 마감해 다우는 다시 5만 선 위로 올라섰습니다. 반도체지수는 0.9% 내렸습니다. 공포지수(VIX)는 14.82로 더 내려와 시장이 매우 평온한 상태입니다. 미국 증시는 오늘(25일) 크리스마스로 휴장합니다.",
+  "news": [
+    {
+      "title_ko": "트럼프 \"AI 칩 수출통제 법안 서명하겠다\"",
+      "summary_ko": "의회를 통과한 첨단 AI 칩 수출 규제 법안에 서명할 뜻을 밝혔다는 보도입니다. 반도체 기업들의 중국 판매에 영향을 줄 수 있습니다.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+    },
+    {
+      "title_ko": "애플, 세계 시가총액 1위 탈환…5조 달러에 다시 근접",
+      "summary_ko": "애플이 다시 세계에서 가장 가치 있는 기업이 됐습니다.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html"
+    },
+    {
+      "title_ko": "코스피 호황부터 K팝 AI까지…AI가 바꾼 2026년 한국",
+      "summary_ko": "AI 붐이 반도체 근로자 임금, 반도체 학과 인기, 공공서비스와 대중문화까지 바꿔놓았다는 분석입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+    },
+    {
+      "title_ko": "스페이스X, AI 인프라 구축의 최대 기여자 될 수도",
+      "summary_ko": "제프리스는 스페이스X의 대규모 투자가 전력 관련주를 다시 끌어올릴 핵심이라고 봤습니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "\"무기화된 AI 때문에 내년 최고 투자처는 사이버보안\"",
+      "summary_ko": "에어비앤비 초기 투자자 릭 하이츠만은 AI를 이용한 공격이 급증해 보안 기업에 적극 투자하고 있다고 밝혔습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.85%로 1bp 하락. 연휴 장이라 큰 변화 없음.",
+    "US10Y": "5.04%로 1bp 상승. 5% 위에 머물러 기술주에 부담은 남아 있음.",
+    "DXY": "106.064로 0.29% 하락. 20일·60일 평균보다 높아 달러 강세 기조는 유지.",
+    "VIX": "14.82로 5.48% 하락. 20을 크게 밑돌아 시장이 매우 평온함."
+  },
+  "fx_comment": "원/달러는 1,333.51원으로 0.21% 내려 한 주간 1.46% 하락했습니다(원화 강세). 원/100엔도 821.2원으로 0.72% 내렸습니다.",
+  "stock_notes": {
+    "NVDA": "0.72% 오른 141.83달러로 5일·20일선(약 138~140달러) 위를 지킴. 60일선(177.95)과는 아직 거리가 멂.",
+    "QLD": "0.99% 오른 77.81달러로 5일·20일선 위 유지.",
+    "ANT": "2.71% 오른 157.05달러로 5일·20일선 위 강세. 한 주간 14.22% 상승.",
+    "SPCX": "0.15% 오른 155.15달러로 5일·20일·60일선 모두 위 강세 유지.",
+    "AAPL": "0.95% 오른 345.67달러로 5일·20일·60일선(약 342~344달러)을 모두 넘어서며 단기 강세 전환 신호. 시총 1위 복귀.",
+    "PLTR": "0.16% 오른 208.16달러로 5일·20일·60일선 모두 위. 마이클 버리는 시총 5,000억 달러가 '터무니없다'며 하락에 베팅.",
+    "MU": "1.41% 내린 760.19달러로 한 주간 11.59% 하락. 5일선(782.3)·60일선 아래, 20일선(744.08) 위는 유지.",
+    "TSM": "0.5% 내린 348.11달러로 5일선(351.63) 아래, 20일선(348.32) 근처에서 방향 탐색 중."
+  },
+  "calendar_today": [],
+  "calendar_month": [
+    {"date": "12/25(금)", "title_ko": "크리스마스 미국 증시 휴장", "why": "오늘은 미국 시장이 쉬어 내일 브리핑의 시세는 크게 바뀌지 않을 수 있음."},
+    {"date": "1/1(금)", "title_ko": "신정 미국 증시 휴장", "why": "연말연시 거래량 감소에 유의."},
+    {"date": "1/14(목) 미국", "title_ko": "TSMC 실적 발표", "why": "관심종목. 수출 규제 이후 AI 반도체 수요를 확인할 새해 첫 대형 실적."}
+  ],
+  "weekly": null
+}
