@@ -1,0 +1,71 @@
+{
+  "kst_date": "2026-12-26",
+  "brief_type": "daily",
+  "kakao_text": "🎄 미 증시 크리스마스 휴장(시세는 24일 기준)\nVIX 5주간 59% 급락, 1990년 이후 최대 낙폭\n원/달러 1,332원대로 소폭 하락\n다음 주 연말 장, 1/1 신정 휴장",
+  "ai_comment": "휴장일, 공포지수 역대급 하락이 남긴 연말 안도감",
+  "quote": {
+    "text_ko": "우리는 사실상 제품을 빌려주는 방식이 될 것입니다.",
+    "text_en": "We're essentially going to be renting the product.",
+    "speaker": "젠슨 황 (Jensen Huang)",
+    "role": "엔비디아 CEO",
+    "source": "24/7 Wall St.",
+    "date": "2026-12-25",
+    "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/"
+  },
+  "market_summary": "미국 증시는 25일 크리스마스로 휴장해 지수와 종목 시세는 24일 조기 폐장 기준 그대로입니다. 당시 다우 +0.86%, S&P500 +0.71%, 나스닥 +0.63%로 올랐고 반도체지수는 0.9% 내렸습니다. 공포지수(VIX)는 14.82로, 5주 만에 59% 떨어져 1990년 이후 가장 큰 5주 하락폭을 기록했다는 분석이 나왔습니다. 이번 분기에는 기술 업종만 빼고 S&P500의 모든 업종이 올랐다는 점도 눈에 띕니다.",
+  "news": [
+    {
+      "title_ko": "공포지수, 5주 새 59% 급락…1990년 이후 최대 하락폭",
+      "summary_ko": "월가의 공포지수가 36년 만에 가장 빠르게 떨어졌습니다. 과거에는 이런 뒤에 주가가 대체로 올랐다는 분석입니다.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/"
+    },
+    {
+      "title_ko": "이번 분기 S&P500, 기술 업종 빼고 모두 상승",
+      "summary_ko": "11개 업종 중 10개가 올랐지만, 일부 반도체주가 지수 전체를 끌어내렸다는 분석입니다.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/"
+    },
+    {
+      "title_ko": "젠슨 황 \"칩을 팔지 않고 빌려주겠다\"…밀수 사태가 낳은 사업 방식 변화",
+      "summary_ko": "엔비디아가 칩 판매 대신 임대 방식으로 바꾸려 한다는 내용입니다. 우회 반출을 막기 위한 대응으로 풀이됩니다.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/"
+    },
+    {
+      "title_ko": "AI가 사이버 공격을 가속…하지만 수법은 익숙한 것",
+      "summary_ko": "AI로 공격이 빨라졌지만 해커들은 여전히 도용한 계정·피싱 같은 전통적 수법을 쓴다는 분석입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+    },
+    {
+      "title_ko": "구리, 가격은 떨어지는데 광산 투자는 3,320억 달러 부족",
+      "summary_ko": "구리 가격이 12월 중순 1년 최저를 찍었지만, 2050년까지 공급 부족을 메우려면 대규모 신규 투자가 필요하다는 분석입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.85%(24일 기준). 휴장으로 변동 없음.",
+    "US10Y": "5.04%(24일 기준). 5% 위에 머물러 기술주에 부담은 남아 있음.",
+    "DXY": "106.06(24일 기준). 20일·60일 평균보다 높아 달러 강세 기조 유지.",
+    "VIX": "14.82(24일 기준). 20을 크게 밑돌아 시장이 매우 평온한 상태."
+  },
+  "fx_comment": "원/달러는 1,332.78원으로 0.26% 내려(원화 강세) 한 주간 0.45% 하락했습니다. 원/100엔은 824.8원으로 큰 변화가 없습니다.",
+  "stock_notes": {
+    "NVDA": "휴장으로 141.83달러(24일 기준). 5일·20일선 위지만 60일선(177.95)과는 거리가 멂. 칩 판매를 임대 방식으로 바꾸는 사업 변화에 주목.",
+    "QLD": "77.81달러(24일 기준)로 5일·20일선 위 유지.",
+    "ANT": "157.05달러(24일 기준)로 5일·20일선 위 강세. 나스닥100 편입 후 변동성은 큰 편.",
+    "SPCX": "155.15달러(24일 기준)로 5일·20일·60일선 모두 위. 엔비디아 칩 2,500억 달러어치 구매 가능성 보도.",
+    "AAPL": "345.67달러(24일 기준)로 5일·20일·60일선을 모두 넘어선 상태. 시총 1위 복귀 이후 흐름에 주목.",
+    "PLTR": "208.16달러(24일 기준)로 5일·20일·60일선 모두 위 강세.",
+    "MU": "760.19달러(24일 기준)로 한 주간 11.59% 하락. 5일·60일선 아래, 20일선(744.08) 위는 유지.",
+    "TSM": "348.11달러(24일 기준). 5일선 아래, 20일선(348.32) 근처에서 방향 탐색 중."
+  },
+  "calendar_today": [],
+  "calendar_month": [
+    {"date": "1/1(금)", "title_ko": "신정 미국 증시 휴장", "why": "연말연시 거래량 감소로 작은 뉴스에도 가격이 크게 움직일 수 있음."},
+    {"date": "1/14(목) 미국", "title_ko": "TSMC 실적 발표", "why": "관심종목. 수출 규제 이후 AI 반도체 수요를 확인할 새해 첫 대형 실적."}
+  ],
+  "weekly": null
+}
