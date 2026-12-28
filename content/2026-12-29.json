@@ -1,0 +1,74 @@
+{
+  "kst_date": "2026-12-29",
+  "brief_type": "daily",
+  "kakao_text": "📉 미 증시 소폭 하락: 나스닥 -0.38%, S&P500 -0.16%\n미국, 쿠바 공습…트럼프 \"연준이 최대의 적\"\nAI 칩 수출통제 법 시행 확정, 마이크론 -1.83%\n원/달러 1,339원, 12/31 새벽 FOMC 의사록",
+  "ai_comment": "지정학 긴장 속 연말 장은 숨 고르기",
+  "quote": {
+    "text_ko": "중국도, 러시아도, 그 누구도 아닌 연준이 우리나라의 가장 크고 위험한 적이다.",
+    "text_en": "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy.",
+    "speaker": "도널드 트럼프 (Donald Trump)",
+    "role": "미국 대통령",
+    "source": "CNBC",
+    "date": "2026-12-28",
+    "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+  },
+  "market_summary": "월요일 미 증시는 소폭 내렸습니다. S&P500 -0.16%, 나스닥 -0.38%, 다우 -0.11%로 마감했고, 반도체지수는 0.84% 올랐습니다. 미국의 쿠바 공습으로 지정학적 긴장이 커졌고, 트럼프 대통령이 AI 칩 수출통제 법안을 그대로 법으로 만들기로 하면서 반도체주는 장 초반 흔들렸습니다. 국채 금리는 10년물 5.04%로 변동이 없었고, 공포지수(VIX)는 15.43으로 낮은 수준을 유지했습니다.",
+  "news": [
+    {
+      "title_ko": "미국, 쿠바 공습…트럼프 \"본토에 대한 직접적 위협\"",
+      "summary_ko": "트럼프 대통령은 공습이 '완전한 성공'이라며 추가 군사행동 가능성도 열어뒀습니다. 미 항공당국은 쿠바 영공 비행을 금지했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "title_ko": "트럼프 \"연준이 최대의 적\"…금리 인하 요구",
+      "summary_ko": "트럼프 대통령이 다시 연준을 강하게 비판했지만, 월가는 이 공세를 크게 신경 쓰지 않는 분위기이며 금리 인상 흐름을 막기는 어렵다는 분석입니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "트럼프, AI 칩 대중 수출통제 법 시행 허용…반도체주 약세 출발",
+      "summary_ko": "새 수출 규제가 1월 1일부터 적용될 예정이라 반도체 기업들이 영향을 따져보고 있습니다.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+    },
+    {
+      "title_ko": "칩만이 아니다…대중 수출통제가 AI 투자 전반에 미칠 영향",
+      "summary_ko": "중국의 보복 가능성에 광통신주는 내리고 희토류주는 올랐습니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "트럼프, 1월 1일부터 캐나다산 자동차·부품 관세 50%로 올릴 수도",
+      "summary_ko": "무역협상 진전이 없을 경우 관세를 올리겠다고 예고한 시한이 다가오고 있습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.85%로 변동 없음. 추가 금리 인상 기대가 유지되는 수준.",
+    "US10Y": "5.04%로 변동 없음. 5% 위에 머물러 기술주에 부담.",
+    "DXY": "106.428로 0.35% 상승. 5일·20일·60일 평균을 모두 웃돌아 달러 강세가 이어짐.",
+    "VIX": "15.43으로 4.12% 상승. 지정학 뉴스에도 20 아래로 시장은 평온한 편."
+  },
+  "fx_comment": "원/달러는 1,339.02원으로 0.21% 올라 20일 평균(약 1,329원)보다 높습니다(원화 약세). 원/100엔은 820.3원으로 0.66% 내려 엔화 약세가 이어지고 있습니다.",
+  "stock_notes": {
+    "NVDA": "141.85달러로 보합. 5일·20일선(약 137~140달러) 위지만 60일선(176.46)과는 거리가 멂. 1월 1일 시행되는 수출 규제 영향에 주목.",
+    "QLD": "0.67% 내린 77.29달러. 5일·20일선 위는 유지.",
+    "ANT": "1.84% 내린 154.16달러. 5일·20일선 위 유지. 사상 최고가 근처에서 숨 고르기.",
+    "SPCX": "0.44% 내린 154.47달러로 5일·20일·60일선 모두 위 강세 유지.",
+    "AAPL": "0.55% 내린 343.76달러로 5일·20일선(약 343달러) 근처, 60일선(344.46) 바로 아래에서 방향 탐색.",
+    "PLTR": "0.64% 내린 206.82달러로 5일선(207.12) 바로 아래, 20일·60일선 위는 유지.",
+    "MU": "1.83% 내린 746.26달러로 한 주간 7.45% 하락. 미국이 중국 최대 메모리 업체를 군사기업 목록에서 빼면서 경쟁 우려가 커짐. 20일선(749.04) 아래로 내려옴.",
+    "TSM": "348.03달러로 보합. 20일선(348.06) 근처에서 방향 탐색. 대만 리스크가 커졌다는 평가도 나옴."
+  },
+  "calendar_today": [],
+  "calendar_month": [
+    {"date": "12/31(목) 04:00", "title_ko": "FOMC 의사록 공개", "why": "12월 금리 인상 당시 연준 위원들의 논의로 내년 추가 인상 힌트를 얻을 수 있음."},
+    {"date": "1/1(금)", "title_ko": "신정 미국 증시 휴장", "why": "연말연시 거래량 감소로 작은 뉴스에도 가격이 크게 움직일 수 있음."},
+    {"date": "1/1(금)", "title_ko": "AI 칩 대중 수출통제 시행·캐나다 자동차 관세 인상 시한", "why": "반도체·자동차 업종에 영향을 줄 수 있는 정책 변화."},
+    {"date": "1/14(목) 미국", "title_ko": "TSMC 실적 발표", "why": "관심종목. 수출 규제 이후 AI 반도체 수요를 확인할 새해 첫 대형 실적."},
+    {"date": "1/28(목) 미국", "title_ko": "애플 실적 발표", "why": "관심종목. 연말 아이폰 판매와 AI 전략을 확인."}
+  ],
+  "weekly": null
+}
