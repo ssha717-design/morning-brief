@@ -1,0 +1,65 @@
+{
+  "kst_date": "2026-12-31",
+  "brief_type": "daily",
+  "kakao_text": "📉 미 증시 3일 연속 하락: 다우 -0.98%, S&P500 -0.84%\nFOMC 의사록 \"내년 추가 인상, 더 큰 폭도 가능\"\n엔비디아 -2.46%, 팔란티어 +2.11%\n10년물 5%대 연말 마감 유력, 내일 신정 휴장",
+  "ai_comment": "연준의 매파적 의사록에 한 해 마지막 장 약세",
+  "quote": null,
+  "market_summary": "수요일 미 증시는 사흘 연속 내렸습니다. 다우 -0.98%, S&P500 -0.84%, 나스닥 -0.83%로 마감했고 반도체지수도 1.49% 빠졌습니다. 공개된 12월 FOMC 의사록에서 연준 위원들이 내년 추가 금리 인상을 예상했고 일부는 더 큰 폭의 인상도 열어둔 것으로 나타나 투자심리가 위축됐습니다. 10년물 국채 금리는 5.06%로, 2001년 이후 처음으로 5% 위에서 한 해를 마칠 가능성이 커졌습니다. 공포지수(VIX)는 16.82로 올랐습니다.",
+  "news": [
+    {
+      "title_ko": "FOMC 의사록 \"내년 추가 금리 인상…일부는 더 큰 폭도 열어둬\"",
+      "summary_ko": "12월 8~9일 회의에서 연준 위원들은 추가 인상이 필요하다고 봤고, 일부는 한 번에 더 크게 올리는 방안도 배제하지 않았습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+      "title_ko": "연준, 물가 잡기 '정체'에 내년 더 공격적 인상 지지",
+      "summary_ko": "끈질긴 물가에 대한 걱정이 커서 연준 수뇌부가 금리를 더 올릴 준비가 돼 있음을 내비쳤다는 분석입니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "미 10년물 금리, 2001년 이후 처음 5% 위에서 한 해 마감 앞둬",
+      "summary_ko": "이번 달 장기 국채 금리가 이례적으로 오래 올랐습니다. 과거 비슷한 시기의 주가 흐름을 짚은 기사입니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "팔란티어, 미 국방 AI 매출 내년 두 배 전망",
+      "summary_ko": "전장 관리 AI 시스템의 연간 매출이 10억 달러를 넘었고, 내년엔 20억 달러에 이를 것이라는 애널리스트 전망입니다.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+    },
+    {
+      "title_ko": "머스크, 테슬라-앤트로픽 장기 계약 공개",
+      "summary_ko": "스페이스X가 앤트로픽 AI로 자체 AI를 학습시켰다는 보도가 나온 뒤, 머스크가 테슬라와 앤트로픽의 장기 계약 사실을 밝혔습니다.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
+    }
+  ],
+  "indicator_today": {
+    "US2Y": "4.83%로 2bp 하락. 추가 인상 예상에도 단기 금리는 크게 움직이지 않음.",
+    "US10Y": "5.06%로 1bp 하락. 5% 위에서 한 해를 마칠 가능성이 커 기술주에 부담.",
+    "DXY": "106.98로 0.16% 상승. 5일·20일·60일 평균을 모두 웃돌아 달러 강세가 이어짐.",
+    "VIX": "16.82로 8.17% 상승. 여전히 20 아래지만 연말 경계감이 조금 커짐."
+  },
+  "fx_comment": "원/달러는 1,335.53원으로 소폭 내렸고 20일 평균(약 1,329원)보다 조금 높습니다. 원/100엔은 820.3원으로 엔화 약세가 이어지고 있습니다.",
+  "stock_notes": {
+    "NVDA": "2.46% 내린 136.67달러로 5일선(140.25) 아래, 20일선(135.53) 근처까지 밀림. 1월 1일 대중 수출통제 시행으로 중국 매출을 '0'으로 봐야 한다는 의견도.",
+    "QLD": "1.54% 내린 75.22달러. 5일선 아래지만 20일선(73.23) 위는 유지.",
+    "ANT": "2.02% 오른 153.37달러로 5일선(153.57) 근처, 20일선 위. 테슬라와 장기 계약 소식.",
+    "SPCX": "2.27% 내린 151달러로 5일선(154.01) 아래. 20일·60일선(약 145달러) 위는 유지.",
+    "AAPL": "1% 내린 339.98달러로 5일·20일·60일선 모두 아래로 단기 약세. 메모리 비용 급등 보도.",
+    "PLTR": "2.11% 오른 212.92달러로 5일·20일·60일선 모두 위 강세. 국방 AI 매출 확대 전망.",
+    "MU": "1.98% 내린 698.22달러로 700달러 아래로. 5일·20일·60일선 모두 아래로 약세가 이어짐. 골드만삭스 일부 부서는 매수 의견.",
+    "TSM": "0.35% 내린 341.38달러로 5일·20일선(약 345~346달러) 아래. 내년 설비투자 800억 달러 계획 발표."
+  },
+  "calendar_today": [],
+  "calendar_month": [
+    {"date": "1/1(금)", "title_ko": "신정 미국 증시 휴장", "why": "새해 첫날 휴장. 내일 브리핑의 시세는 오늘과 같을 수 있음."},
+    {"date": "1/1(금)", "title_ko": "AI 칩 대중 수출통제 시행·캐나다 자동차 관세 인상 시한", "why": "반도체·자동차 업종에 영향을 줄 수 있는 정책 변화."},
+    {"date": "1/14(목) 미국", "title_ko": "TSMC 실적 발표", "why": "관심종목. 수출 규제 이후 AI 반도체 수요를 확인할 새해 첫 대형 실적."},
+    {"date": "1/28(목) 미국", "title_ko": "애플 실적 발표", "why": "관심종목. 연말 아이폰 판매와 메모리 비용 부담을 확인."}
+  ],
+  "weekly": null
+}
